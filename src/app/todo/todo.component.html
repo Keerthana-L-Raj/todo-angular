@@ -1,0 +1,31 @@
+<!-- <p>todo works!</p> -->
+<!-- <div class="mt-5 flex">
+    <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/8476/8476676.png" alt="">
+    </div>
+    <div>
+        <div>
+            <input type="text">
+            <img src="https://cdn-icons-png.flaticon.com/512/1273/1273767.png" alt="" class="ms-2" width="30px">
+        </div>
+    </div>
+</div> -->
+<!-- todo.component.html -->
+<div class="container mt-5">
+  <div class="d-flex justify-content-center">
+    <img src="https://cdn-icons-png.flaticon.com/512/8476/8476676.png" alt="Todo Logo" width="80px">
+  </div>
+
+  <h2 class="text-center mt-3 text-success fw-bold">My Todo List</h2>
+
+
+  <div class="d-flex justify-content-center mt-4">
+    <input type="text" class="form-control w-50" placeholder="Enter a new task..." [(ngModel)]="newTask">
+    <button class="btn btn-success ms-2" (click)="addTask()">
+      <img src="https://cdn-icons-png.flaticon.com/512/1273/1273767.png" width="20px" alt="Add">
+    </button>
+  </div>
+
+ 
+ 
+</div>

@@ -1,0 +1,5 @@
+.landing {
+  height: 80vh; /* Full screen */
+  background-color:white; /* Bootstrap success green */
+  text-align: center;
+}
